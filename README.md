@@ -11,6 +11,13 @@
   <br>
   <a href="https://selimstone.netlify.app">selimstone.netlify.app</a>
   </samp>
+
+<p align="center">
+  <a href="https://github.com/sponsors/selimstone">
+    <img src="https://img.shields.io/badge/Sponsor-Selim%20on%20GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" />
+  </a>
+</p>
+
   <p align="center"> 
     <img src="https://spotify-now-playing-svg-phi.vercel.app/api?style=wave&theme=dark" align="top" alt="Spotify Now Playing"/>
   </p>
